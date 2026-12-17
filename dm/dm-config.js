@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"travel-03","name":"Binario Tre","niche":{"en":"Travel agencies","fr":"Agences de voyage","ar":"وكالات الأسفار"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
