@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/binario-tre/
-  Source: https://github.com/8bsite/travel-agency-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Binario Tre — slow rail journeys through Italy, three stops at a time · Demo by Digital Motion</title>
 <meta name="description" content="Five-day small-group journeys on Italy's regional trains: three towns, a maker's studio at every stop, twelve travellers and one host from Florence.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Binario Tre — slow rail journeys through Italy, three stops at a time">
 <meta property="og:description" content="Five-day small-group journeys on Italy's regional trains: three towns, a maker's studio at every stop, twelve travellers and one host from Florence.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/tiktoksans/v8/70l9u7g-Lm8OXGnh_Ow1sUfFMmlnhbRF425wxXH-UGeud7XItbaHtxhgqsbDdQ.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,10 +101,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #465016;
@@ -131,7 +124,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 /* fallback faces */
 @font-face { font-family: "TikTok Sans Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 119.2%; ascent-override: 83.9%; descent-override: 25.2%; line-gap-override: 0%; }
@@ -141,7 +134,7 @@
 /* end fallback faces */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-[data-8b-section] { scroll-margin-top: 5rem; }
+[data-site-section] { scroll-margin-top: 5rem; }
 body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 1.0625rem; line-height: 1.55; font-weight: 400; overflow-x: clip; }
 h1, h2, h3, h4, p, figure, dl, dd, ol, ul, blockquote { margin: 0; }
 ol, ul { padding: 0; list-style: none; }
@@ -152,12 +145,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-2); font-size: 1.0625rem; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-stretch: 140%; font-size: clamp(2.4rem, 6.2vw, 5.4rem); font-weight: 800; line-height: 0.92; letter-spacing: -0.035em; text-transform: uppercase; font-style: normal; }
@@ -199,10 +192,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .m-bars__track { position: absolute; top: 18%; bottom: 18%; left: 0; width: calc(100% + 13.5rem); display: block; transform: skewX(-9deg); background-image: repeating-linear-gradient(90deg, var(--color-2) 0 1.7rem, transparent 1.7rem 4.5rem, var(--color-3) 4.5rem 6.2rem, transparent 6.2rem 9rem, var(--color-4) 9rem 10.7rem, transparent 10.7rem 13.5rem); }
 }
 </style>
-<style data-8b-part="section:nav">
+<style data-site-part="section:nav">
 @layer sections {
 #nav { position: fixed; inset: 0 0 auto 0; z-index: 50; background: var(--color-1); color: var(--color-2); transition: transform 0.45s cubic-bezier(0.6, 0, 0.2, 1); }
-:root #nav:where(#nav[data-8b-hidden]) { transform: translateY(-105%); }
+:root #nav:where(#nav[data-site-hidden]) { transform: translateY(-105%); }
 #nav .nav__bar { display: flex; align-items: center; gap: 1.5rem; height: 4.25rem; padding: 0 var(--space-1); }
 #nav .nav__brand { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; font-family: var(--font-1); font-stretch: 140%; font-weight: 800; font-size: 1rem; letter-spacing: -0.02em; text-transform: uppercase; }
 #nav .nav__badge { display: inline-grid; place-items: center; width: 2.3rem; height: 1.6rem; border: 2px solid currentColor; border-radius: var(--radius-2); font-size: 0.85rem; }
@@ -224,7 +217,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 @layer base { #nav :where(#nav-panel[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
 #opening { position: relative; display: grid; grid-template-columns: 100%; grid-template-rows: 100svh auto; }
 #opening .op__view { grid-area: 1 / 1 / 3 / 2; position: sticky; top: 0; align-self: start; height: 100svh; z-index: 1; overflow: hidden; background: var(--color-3); }
@@ -267,7 +260,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @keyframes op-rails { from { transform: translateX(0) skewX(-9deg); } to { transform: translateX(-13.5rem) skewX(-9deg); } }
 }
 </style>
-<style data-8b-part="section:route">
+<style data-site-part="section:route">
 @layer sections {
 #route { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #route .rt__head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: clamp(3rem, 6vw, 5rem); }
@@ -296,7 +289,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:journeys">
+<style data-site-part="section:journeys">
 @layer sections {
 #journeys { padding: var(--space-2) var(--space-1); background: var(--color-3); overflow: clip; }
 #journeys .jr__head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: clamp(3rem, 6vw, 5rem); }
@@ -323,7 +316,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:hosts">
+<style data-site-part="section:hosts">
 @layer sections {
 #hosts { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #hosts .hs__head { max-width: 46rem; display: grid; gap: 1.5rem; margin-bottom: clamp(3rem, 6vw, 5rem); }
@@ -342,7 +335,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:day">
+<style data-site-part="section:day">
 @layer sections {
 #day { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #day .dy__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
@@ -365,7 +358,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:departures">
+<style data-site-part="section:departures">
 @layer sections {
 #departures { padding: var(--space-2) var(--space-1); background: var(--color-5); }
 #departures .dp__bars { margin: calc(-1 * var(--space-2)) calc(-1 * var(--space-1)) var(--space-2); }
@@ -394,7 +387,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:included">
+<style data-site-part="section:included">
 @layer sections {
 #included { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #included .in__head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: clamp(3rem, 6vw, 5rem); }
@@ -417,7 +410,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { padding: var(--space-2) var(--space-1); background: var(--color-3); }
 #faq .fq__head { max-width: 46rem; display: grid; gap: 1.5rem; margin-bottom: clamp(3rem, 6vw, 4.5rem); }
@@ -433,7 +426,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (max-width: 860px) { #faq .fq__list { grid-template-columns: 100%; } }
 }
 </style>
-<style data-8b-part="section:private">
+<style data-site-part="section:private">
 @layer sections {
 #private { position: relative; padding: var(--space-2) 0; background: var(--color-1); overflow: clip; }
 #private .pv__stage { position: relative; display: grid; place-items: center; min-height: min(56rem, 115vh); }
@@ -452,7 +445,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact { padding: var(--space-2) var(--space-1); background: var(--color-5); }
 #contact .ct__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2.5rem, 5vw, 5rem); align-items: start; max-width: 80rem; margin: 0 auto; }
@@ -474,7 +467,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { padding: 0 var(--space-1) 2rem; background: var(--color-1); }
 #footer .ft__bars { margin: 0 calc(-1 * var(--space-1)); }
@@ -486,18 +479,18 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (max-width: 760px) { #footer .ft__cols { grid-template-columns: 100%; } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); --ease-power3-inout: linear(0, 0.002 12.5%, 0.0058 16.4%, 0.0123 19.8%, 0.0228 23.1%, 0.0371 26.1%, 0.0558 28.9%, 0.0788 31.5%, 0.0949 33%, 0.112 34.4%, 0.1314 35.8%, 0.1516 37.1%, 0.1739 38.4%, 0.1987 39.7%, 0.2239 40.9%, 0.2513 42.1%, 0.2812 43.3%, 0.3109 44.4%, 0.3429 45.5%, 0.3773 46.6%, 0.4426 48.5%, 0.5426 51.1%, 0.5927 52.5%, 0.648 54.2%, 0.7002 56%, 0.729 57.1%, 0.7558 58.2%, 0.8033 60.4%, 0.8451 62.7%, 0.8827 65.2%, 0.9004 66.6%, 0.9172 68.1%, 0.9317 69.6%, 0.945 71.2%, 0.9662 74.5%, 0.9816 78.1%, 0.9912 81.8%, 0.9971 86.2%, 0.9995 91.3%, 1); }
-[data-8b-motion~="glide"] { animation-duration: 1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="glide"].is-in { animation-play-state: running; }
-[data-8b-motion~="window"] { animation-name: motion-window-clippath; animation-duration: 1.1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="window"].is-in { animation-play-state: running; }
-[data-8b-motion~="window"] img { animation-name: motion-window-img-scale; animation-duration: 1.5s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="window"].is-in img { animation-play-state: running; }
-[data-8b-motion~="rails"] { view-timeline: --motion-rails block; view-timeline-inset: 0; }
-[data-8b-motion~="rails"] .m-bars__run { animation-name: motion-rails-m-bars-run-translate; animation-timeline: --motion-rails; animation-range: cover 0% cover calc(50% - 5vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-site-motion~="glide"] { animation-duration: 1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="glide"].is-in { animation-play-state: running; }
+[data-site-motion~="window"] { animation-name: motion-window-clippath; animation-duration: 1.1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="window"].is-in { animation-play-state: running; }
+[data-site-motion~="window"] img { animation-name: motion-window-img-scale; animation-duration: 1.5s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="window"].is-in img { animation-play-state: running; }
+[data-site-motion~="rails"] { view-timeline: --motion-rails block; view-timeline-inset: 0; }
+[data-site-motion~="rails"] .m-bars__run { animation-name: motion-rails-m-bars-run-translate; animation-timeline: --motion-rails; animation-range: cover 0% cover calc(50% - 5vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
 @keyframes motion-glide-translate-d { 0% { translate: -220px 0px; } 100% { translate: 0px 0px; } }
 @keyframes motion-glide-translate-m { 0% { translate: -19.78% 0px; } 100% { translate: 0px 0px; } }
 @keyframes motion-glide-skew { 0% { transform: skew(10deg, 0deg); } 100% { transform: skew(0deg, 0deg); } }
@@ -506,15 +499,15 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 @keyframes motion-window-img-scale { 0% { scale: 1.18; } 100% { scale: 1; } }
 @keyframes motion-rails-m-bars-run-translate { 0% { translate: 9% 0px; } 100% { translate: 0px 0px; } }
 @media (min-width: 861px) {
-  [data-8b-motion~="glide"] { animation-name: motion-glide-translate-d, motion-glide-skew, motion-glide-opacity; }
+  [data-site-motion~="glide"] { animation-name: motion-glide-translate-d, motion-glide-skew, motion-glide-opacity; }
 }
 @media (max-width: 860px) {
-  [data-8b-motion~="glide"] { animation-name: motion-glide-translate-m, motion-glide-skew, motion-glide-opacity; }
+  [data-site-motion~="glide"] { animation-name: motion-glide-translate-m, motion-glide-skew, motion-glide-opacity; }
 }
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --opening-e { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --opening-q { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --opening-ph { syntax: '<number>'; inherits: true; initial-value: 0; }
@@ -559,7 +552,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:route" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:route" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --route-m0 { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --route-m1 { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --route-m2 { syntax: '<number>'; inherits: true; initial-value: 0; }
@@ -608,7 +601,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:journeys" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:journeys" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --journeys-k { syntax: '<number>'; inherits: true; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -636,7 +629,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:day" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:day" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #day .dy__view:nth-child(1) { z-index: 1; }
@@ -657,7 +650,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:included" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:included" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --included-div-m-surface-tx { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --included-div-m-surface-ty { syntax: '<number>'; inherits: true; initial-value: 24; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -688,7 +681,7 @@ html { --ease-607dfc: linear(0, 0.1221 2.1%, 0.2364 4.2%, 0.3433 6.3%, 0.4474 8.
 }
 }
 </style>
-<style data-8b-part="scene:private" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:private" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --private-div-pv-ribbon-ty { syntax: '<number>'; inherits: true; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -715,7 +708,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </head>
 <body>
 <!-- navigation: fixed bar: numbered badge and name, six links, Ask for a seat button and a menu button; a menu panel with seven links; hides on scroll down -->
-<header id="nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="112px">
+<header id="nav" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="112px">
   <nav class="nav__bar" aria-label="Main">
     <a class="nav__brand" href="#opening" aria-label="Binario Tre, back to the top"><span class="nav__badge" aria-hidden="true">3</span><span>Binario Tre</span></a>
     <div class="nav__links">
@@ -742,7 +735,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </header>
 <main>
 <!-- opening: two screens: a full-bleed landscape under a two-line title, intro and buttons, then a carriage screen with a window photo and three facts (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section id="opening" data-site-section="opening" aria-labelledby="opening-title">
   <div class="op__view">
     <div class="op__intro"><div class="op__drift">
       <img class="op__photo" src="https://images.unsplash.com/photo-1657544942407-5917cda9dd0e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8dmFsJTIwZCUyN29yY2lhfGVufDF8MHx8fDE3OTEzNjU4Mjl8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1600&q=60" alt="Morning mist over green Tuscan hills, a farmhouse among cypresses" width="1600" height="1000" fetchpriority="high">
@@ -762,8 +755,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     </div>
     <div class="m-bars op__band" aria-hidden="true"><span class="m-bars__run"><span class="m-bars__track"></span></span></div>
   </div>
-  <div class="op__two" data-8b-box="opening-two@section">
-    <figure class="m-window op__window" data-8b-box="opening-window@section"><img class="op__still" src="https://images.unsplash.com/photo-1657544942407-5917cda9dd0e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8dmFsJTIwZCUyN29yY2lhfGVufDF8MHx8fDE3OTEzNjU4Mjl8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1600&q=60" alt="" width="1600" height="1000"></figure>
+  <div class="op__two" data-site-box="opening-two@section">
+    <figure class="m-window op__window" data-site-box="opening-window@section"><img class="op__still" src="https://images.unsplash.com/photo-1657544942407-5917cda9dd0e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8dmFsJTIwZCUyN29yY2lhfGVufDF8MHx8fDE3OTEzNjU4Mjl8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1600&q=60" alt="" width="1600" height="1000"></figure>
     <div class="op__text">
       <h2 class="m-text-2">Every line runs the same way</h2>
       <p class="m-text">We leave Florence on a Monday morning by regional train. Three towns, a day and a half in each, a working studio opened for us at every one, family-run rooms and long dinners. Back on platform three on Friday afternoon.</p>
@@ -776,46 +769,46 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- route: a rail with a marker that travels past three stops, each stop opening from behind slats (animation: scene:route) -->
-<section id="route" data-8b-section="route" aria-labelledby="route-title">
+<section id="route" data-site-section="route" aria-labelledby="route-title">
   <div class="rt__head">
     <h2 class="m-text-2" id="route-title">The Tuscan line</h2>
     <p class="m-text-4">Florence to Prato, Carrara and San Miniato, and back to Florence. Each stop opens when the train gets there.</p>
   </div>
-  <div class="rt__track" data-8b-box="route-track@section">
-    <div class="rt__line" aria-hidden="true"><span class="rt__rail"></span><span class="rt__done"></span><span class="rt__marker" data-8b-box="route-marker@section"></span></div>
-    <ol class="rt__stops" data-8b-items>
-      <li class="rt__stop" data-8b-box="route-s0@section">
+  <div class="rt__track" data-site-box="route-track@section">
+    <div class="rt__line" aria-hidden="true"><span class="rt__rail"></span><span class="rt__done"></span><span class="rt__marker" data-site-box="route-marker@section"></span></div>
+    <ol class="rt__stops" data-site-items>
+      <li class="rt__stop" data-site-box="route-s0@section">
         <figure class="rt__photo"><img src="https://images.unsplash.com/photo-1632932580949-3182167aaebb?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8d29vbCUyMGZhYnJpYyUyMGxvb218ZW58MXwwfHx8MTc5MTM2NTg1MXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=580&q=60" alt="Bales of spun wool stacked on an old wooden cart in a mill" width="1600" height="1067" loading="lazy"></figure>
         <p class="m-text-3 rt__when">Stop 1 · Monday 09:41</p>
         <h3 class="m-text-5">Prato</h3>
         <p class="m-text">The wool mill. Old coats have been carded and re-spun here since 1890; Elena opens the carding room and an archive of forty thousand swatches kept in shoe boxes.</p>
-        <div class="rt__lock" aria-hidden="true" data-8b-items><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="rt__lock" aria-hidden="true" data-site-items><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
       </li>
-      <li class="rt__stop" data-8b-box="route-s1@section">
+      <li class="rt__stop" data-site-box="route-s1@section">
         <figure class="rt__photo"><img src="https://images.unsplash.com/photo-1772543983082-a8a8051ab612?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8bWFyYmxlJTIwYmxvY2tzJTIwcXVhcnJ5fGVufDF8MHx8fDE3OTEzNjU4NTN8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=580&q=60" alt="A white marble quarry cut into terraces, machines working on the floor" width="1600" height="1068" loading="lazy"></figure>
         <p class="m-text-3 rt__when">Stop 2 · Tuesday 14:20</p>
         <h3 class="m-text-5">Carrara</h3>
         <p class="m-text">The quarry and the bench. Up to the Colonnata faces by jeep, then down to Marco's studio, where you rough out a small block of your own.</p>
-        <div class="rt__lock" aria-hidden="true" data-8b-items><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="rt__lock" aria-hidden="true" data-site-items><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
       </li>
-      <li class="rt__stop" data-8b-box="route-s2@section">
+      <li class="rt__stop" data-site-box="route-s2@section">
         <figure class="rt__photo"><img src="https://images.unsplash.com/photo-1650274962056-d05ef8d11262?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8aGlsbCUyMHRvd24lMjB0dXNjYW55JTIwZXZlbmluZ3xlbnwxfDB8fHwxNzkxMzY1ODgxfDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=580&q=60" alt="A hill town of towers in golden evening haze above vineyards" width="1600" height="1067" loading="lazy"></figure>
         <p class="m-text-3 rt__when">Stop 3 · Thursday 10:05</p>
         <h3 class="m-text-5">San Miniato</h3>
         <p class="m-text">The leather bench. Giulia makes twenty pairs of shoes a year; you trace, cut and edge a card wallet that goes home in your pocket.</p>
-        <div class="rt__lock" aria-hidden="true" data-8b-items><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="rt__lock" aria-hidden="true" data-site-items><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
       </li>
     </ol>
   </div>
 </section>
 <!-- journeys: four ticket cards with photo, stops, description, price and a Dates button (animation: scene:journeys) -->
-<section id="journeys" data-8b-section="journeys" aria-labelledby="journeys-title">
+<section id="journeys" data-site-section="journeys" aria-labelledby="journeys-title">
   <div class="jr__head">
     <h2 class="m-text-2" id="journeys-title">Four lines for 2027</h2>
     <p class="m-text-4">Every line runs Monday to Friday from Florence. Prices are per person sharing a room, trains, rooms and studios included.</p>
   </div>
-  <div class="jr__table" data-8b-items data-8b-fixed="4" data-8b-box="journeys-table@section">
-    <article class="m-surface jr__ticket" data-8b-box="journeys-card journeys-c0@section" style="--journeys-article-m-surface-rotate-from: -13.2deg; --journeys-article-m-surface-rotate-to: -1.2deg">
+  <div class="jr__table" data-site-items data-site-fixed="4" data-site-box="journeys-table@section">
+    <article class="m-surface jr__ticket" data-site-box="journeys-card journeys-c0@section" style="--journeys-article-m-surface-rotate-from: -13.2deg; --journeys-article-m-surface-rotate-to: -1.2deg">
       <div class="m-surface__body">
         <figure class="jr__photo"><img src="https://images.unsplash.com/photo-1653843034003-467e337f4c99?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dmFsJTIwZCUyN29yY2lhfGVufDF8MHx8fDE3OTEzNjU4Mjl8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=520&q=60" alt="A road lined with cypress trees winding across golden Tuscan fields" width="1600" height="901" loading="lazy"></figure>
         <div class="jr__info">
@@ -826,7 +819,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </div>
       </div>
     </article>
-    <article class="m-surface jr__ticket" data-8b-box="journeys-card journeys-c1@section" style="--journeys-article-m-surface-rotate-from: 10.4deg; --journeys-article-m-surface-rotate-to: 1.4deg">
+    <article class="m-surface jr__ticket" data-site-box="journeys-card journeys-c1@section" style="--journeys-article-m-surface-rotate-from: 10.4deg; --journeys-article-m-surface-rotate-to: 1.4deg">
       <div class="m-surface__body">
         <figure class="jr__photo"><img src="https://images.unsplash.com/photo-1595359170695-7d7df4f23d4a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dW1icmlhfGVufDF8MHx8fDE3OTEzNjc1NTF8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=510&q=60" alt="An Umbrian hill town above a field of red poppies" width="1600" height="1118" loading="lazy"></figure>
         <div class="jr__info">
@@ -837,7 +830,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </div>
       </div>
     </article>
-    <article class="m-surface jr__ticket" data-8b-box="journeys-card journeys-c2@section" style="--journeys-article-m-surface-rotate-from: -5.2deg; --journeys-article-m-surface-rotate-to: 0.8deg">
+    <article class="m-surface jr__ticket" data-site-box="journeys-card journeys-c2@section" style="--journeys-article-m-surface-rotate-from: -5.2deg; --journeys-article-m-surface-rotate-to: 0.8deg">
       <div class="m-surface__body">
         <figure class="jr__photo"><img src="https://images.unsplash.com/photo-1786339904237-65732cd9a192?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8aXRhbGlhbiUyMHRyYWluJTIwc3RhdGlvbiUyMHBsYXRmb3JtfGVufDF8MHx8fDE3OTEzNjU4Nzh8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=510&q=60" alt="A small station platform above the sea on the Ligurian coast" width="1600" height="1067" loading="lazy"></figure>
         <div class="jr__info">
@@ -848,7 +841,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </div>
       </div>
     </article>
-    <article class="m-surface jr__ticket" data-8b-box="journeys-card journeys-c3@section" style="--journeys-article-m-surface-rotate-from: 15.4deg; --journeys-article-m-surface-rotate-to: 1.4deg">
+    <article class="m-surface jr__ticket" data-site-box="journeys-card journeys-c3@section" style="--journeys-article-m-surface-rotate-from: 15.4deg; --journeys-article-m-surface-rotate-to: 1.4deg">
       <div class="m-surface__body">
         <figure class="jr__photo"><img src="https://images.unsplash.com/photo-1606075160216-aeaa1b0aa1ec?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8bGFuZ2hlJTIwdmluZXlhcmRzfGVufDF8MHx8fDE3OTEzNjc1MTh8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=510&q=60" alt="Rows of autumn vines running toward distant hills" width="1600" height="1060" loading="lazy"></figure>
         <div class="jr__info">
@@ -862,26 +855,26 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- hosts: three hosts with a photo of their hands at work, name, role and a quote -->
-<section id="hosts" data-8b-section="hosts" aria-labelledby="hosts-title">
+<section id="hosts" data-site-section="hosts" aria-labelledby="hosts-title">
   <div class="hs__head">
-    <h2 class="m-text-2" id="hosts-title" data-8b-motion="glide">Who waits at each stop</h2>
+    <h2 class="m-text-2" id="hosts-title" data-site-motion="glide">Who waits at each stop</h2>
     <p class="m-text-4">Not guides: people at work, who let twelve strangers into the room for a morning and keep working while they explain.</p>
   </div>
-  <ul class="hs__list" data-8b-items>
+  <ul class="hs__list" data-site-items>
     <li class="hs__host">
-      <figure class="m-window hs__photo" data-8b-motion="window"><img src="https://images.unsplash.com/photo-1597371140946-cfd3dd5a76b9?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8d29vbCUyMGZhYnJpYyUyMGxvb218ZW58MXwwfHx8MTc5MTM2NTg1MXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=670&q=60" alt="Hands guiding white warp threads at a wooden hand loom" width="1600" height="1040" loading="lazy"></figure>
+      <figure class="m-window hs__photo" data-site-motion="window"><img src="https://images.unsplash.com/photo-1597371140946-cfd3dd5a76b9?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8d29vbCUyMGZhYnJpYyUyMGxvb218ZW58MXwwfHx8MTc5MTM2NTg1MXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=670&q=60" alt="Hands guiding white warp threads at a wooden hand loom" width="1600" height="1040" loading="lazy"></figure>
       <h3 class="m-text-5">Elena Mati</h3>
       <p class="m-text-3 hs__role">Mill archivist · Prato</p>
       <p class="m-text hs__quote">“Every swatch in here was cut from a coat somebody wore out. I can tell you whose.”</p>
     </li>
     <li class="hs__host">
-      <figure class="m-window hs__photo" data-8b-motion="window"><img src="https://images.unsplash.com/photo-1694438058376-f7af2f661ac2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8c3RvbmUlMjBjYXJ2aW5nJTIwY2hpc2VsJTIwaGFuZHN8ZW58MXwwfHx8MTc5MTM2ODU0MXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=650&q=60" alt="Hands working a dark stone carving with a hand tool" width="1600" height="1067" loading="lazy"></figure>
+      <figure class="m-window hs__photo" data-site-motion="window"><img src="https://images.unsplash.com/photo-1694438058376-f7af2f661ac2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8c3RvbmUlMjBjYXJ2aW5nJTIwY2hpc2VsJTIwaGFuZHN8ZW58MXwwfHx8MTc5MTM2ODU0MXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=650&q=60" alt="Hands working a dark stone carving with a hand tool" width="1600" height="1067" loading="lazy"></figure>
       <h3 class="m-text-5">Marco Bertozzi</h3>
       <p class="m-text-3 hs__role">Stone carver · Carrara</p>
       <p class="m-text hs__quote">“The block tells you where it wants to split. I just listen a little faster than most.”</p>
     </li>
     <li class="hs__host">
-      <figure class="m-window hs__photo" data-8b-motion="window"><img src="https://images.unsplash.com/photo-1787005241178-c9006ea9610b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8c2hvZW1ha2VyJTIwd29ya3Nob3AlMjBoYW5kc3xlbnwxfDB8fHwxNzkxMzY1ODU0fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=650&q=60" alt="A hand tracing a paper pattern onto brown leather with a pen" width="1600" height="1067" loading="lazy"></figure>
+      <figure class="m-window hs__photo" data-site-motion="window"><img src="https://images.unsplash.com/photo-1787005241178-c9006ea9610b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8c2hvZW1ha2VyJTIwd29ya3Nob3AlMjBoYW5kc3xlbnwxfDB8fHwxNzkxMzY1ODU0fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=650&q=60" alt="A hand tracing a paper pattern onto brown leather with a pen" width="1600" height="1067" loading="lazy"></figure>
       <h3 class="m-text-5">Giulia Ferro</h3>
       <p class="m-text-3 hs__role">Shoemaker · San Miniato</p>
       <p class="m-text hs__quote">“A pair takes me forty hours. You will see the first four, and they are the important ones.”</p>
@@ -889,7 +882,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </ul>
 </section>
 <!-- day: a sticky window that changes its view beside three timed entries, on a ground that turns from olive to brown to dark (animation: scene:day) -->
-<section id="day" data-8b-section="day" aria-labelledby="day-title">
+<section id="day" data-site-section="day" aria-labelledby="day-title">
   <div class="dy__grid">
     <div class="dy__stage">
       <div class="m-window dy__window">
@@ -900,7 +893,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     </div>
     <div class="dy__copy">
       <h2 class="m-text-2" id="day-title">A day on the line</h2>
-      <ol class="dy__steps" data-8b-items>
+      <ol class="dy__steps" data-site-items>
         <li class="dy__step">
           <p class="m-text-5 dy__time"><time>07:52</time></p>
           <h3 class="m-text-5">Platform three</h3>
@@ -924,10 +917,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- departures: a table of seven 2027 departures with seats left and price, under a band of sleeper bars -->
-<section id="departures" data-8b-section="departures" aria-labelledby="departures-title">
-  <div class="m-bars dp__bars" aria-hidden="true" data-8b-motion="rails"><span class="m-bars__run"><span class="m-bars__track"></span></span></div>
+<section id="departures" data-site-section="departures" aria-labelledby="departures-title">
+  <div class="m-bars dp__bars" aria-hidden="true" data-site-motion="rails"><span class="m-bars__run"><span class="m-bars__track"></span></span></div>
   <div class="dp__head">
-    <h2 class="m-text-2" id="departures-title" data-8b-motion="glide">Departures 2027</h2>
+    <h2 class="m-text-2" id="departures-title" data-site-motion="glide">Departures 2027</h2>
     <p class="m-text-4">Seven departures, twelve seats each. A deposit of 20% holds yours; the rest is due sixty days before the train.</p>
   </div>
   <div class="m-surface dp__sheet">
@@ -935,7 +928,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <table>
         <caption class="visually-hidden">Departures in 2027 with seats left and price per person</caption>
         <thead><tr><th class="m-text-3" scope="col">Line</th><th class="m-text-3" scope="col">Dates</th><th class="m-text-3" scope="col">Seats left</th><th class="m-text-3" scope="col">Per person</th><th scope="col"><span class="visually-hidden">Reserve</span></th></tr></thead>
-        <tbody data-8b-items>
+        <tbody data-site-items>
           <tr><td class="m-text-5 dp__line">Tuscan</td><td class="m-text">12–16 April</td><td class="m-text">4 of 12</td><td class="m-text dp__price">€2,480</td><td class="dp__go"><a class="m-link" href="#contact">Reserve</a></td></tr>
           <tr><td class="m-text-5 dp__line">Umbrian</td><td class="m-text">3–7 May</td><td class="m-text">7 of 12</td><td class="m-text dp__price">€2,390</td><td class="dp__go"><a class="m-link" href="#contact">Reserve</a></td></tr>
           <tr><td class="m-text-5 dp__line">Riviera</td><td class="m-text">24–28 May</td><td class="m-text">2 of 12</td><td class="m-text dp__price">€2,650</td><td class="dp__go"><a class="m-link" href="#contact">Reserve</a></td></tr>
@@ -950,13 +943,13 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   <p class="m-text dp__note">Need other dates? Groups of eight or more can have any line on their own dates.</p>
 </section>
 <!-- included: a ticket listing what is covered and a stub listing what is not (animation: scene:included) -->
-<section id="included" data-8b-section="included" aria-labelledby="included-title">
+<section id="included" data-site-section="included" aria-labelledby="included-title">
   <div class="in__head">
     <h2 class="m-text-2" id="included-title">One ticket covers it</h2>
     <p class="m-text-4">One price from the Monday platform to the Friday platform. The stub lists what stays with you.</p>
   </div>
   <div class="in__ticket">
-    <div class="m-surface in__main" data-8b-box="included-m2@section">
+    <div class="m-surface in__main" data-site-box="included-m2@section">
       <div class="m-surface__body">
         <h3 class="m-text-5">Covered</h3>
         <ul class="in__list">
@@ -970,7 +963,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <p class="m-text in__price">From <strong>€2,390</strong> per person sharing · single room +€340</p>
       </div>
     </div>
-    <div class="m-surface in__stub" data-8b-box="included-m1@section">
+    <div class="m-surface in__stub" data-site-box="included-m1@section">
       <div class="m-surface__body">
         <h3 class="m-text-5">Not covered</h3>
         <ul>
@@ -984,12 +977,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- faq: six questions as native details in two columns under a heading -->
-<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" data-site-section="faq" aria-labelledby="faq-title">
   <div class="fq__head">
-    <h2 class="m-text-2" id="faq-title" data-8b-motion="glide">Before you book</h2>
+    <h2 class="m-text-2" id="faq-title" data-site-motion="glide">Before you book</h2>
     <p class="m-text-4">The questions people ask us on the phone, answered the way we answer them there.</p>
   </div>
-  <div class="fq__list" data-8b-items>
+  <div class="fq__list" data-site-items>
     <details><summary><span class="m-text-5">How fit do I need to be?</span></summary><p class="m-text">Walks stay under five kilometres a day, mostly on cobbles and some steps. The Carrara quarry is reached by jeep.</p></details>
     <details><summary><span class="m-text-5">What happens to my luggage?</span></summary><p class="m-text">One case each travels by van between hotels, so on the train you only carry a day bag.</p></details>
     <details><summary><span class="m-text-5">Can I come on my own?</span></summary><p class="m-text">About half our travellers do. A single room costs €340 more and we never pair strangers.</p></details>
@@ -999,11 +992,11 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- private: a photo of a long table with a crossed paper band and ribbon offering a private line (animation: scene:private) -->
-<section id="private" data-8b-section="private" aria-labelledby="private-title">
+<section id="private" data-site-section="private" aria-labelledby="private-title">
   <div class="pv__stage">
     <figure class="pv__photo"><img src="https://images.unsplash.com/photo-1681407980086-971a5defe219?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8bG9uZyUyMHRhYmxlJTIwZGlubmVyJTIwb3V0ZG9vciUyMGl0YWx5fGVufDF8MHx8fDE3OTEzNjU4ODB8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1600&q=60" alt="A long outdoor table set with glasses for a large group" width="1600" height="1067" loading="lazy"></figure>
-    <div class="pv__ribbon" aria-hidden="true" data-8b-box="private-m3@section"></div>
-    <div class="pv__band" data-8b-box="private-m4@section">
+    <div class="pv__ribbon" aria-hidden="true" data-site-box="private-m3@section"></div>
+    <div class="pv__band" data-site-box="private-m4@section">
       <div class="pv__inner">
         <h2 class="m-text-2" id="private-title">Hire the whole carriage</h2>
         <div class="pv__side">
@@ -1015,20 +1008,20 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- contact: office details and an enquiry form with line, month and number of travellers -->
-<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+<section id="contact" data-site-section="contact" aria-labelledby="contact-title">
   <div class="ct__grid">
     <div class="ct__intro">
-      <h2 class="m-text-2" id="contact-title" data-8b-motion="glide">Ask for a seat</h2>
+      <h2 class="m-text-2" id="contact-title" data-site-motion="glide">Ask for a seat</h2>
       <p class="m-text-4">Tell us the line and the month. We answer within one working day with what is free.</p>
       <dl class="ct__office">
         <div><dt class="m-text-3">Office</dt><dd class="m-text">Via Esempio 1<br>50100 Firenze, Italy</dd></div>
         <div><dt class="m-text-3">Hours</dt><dd class="m-text">Monday to Friday<br>9:30–18:00</dd></div>
-        <div><dt class="m-text-3">Phone</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link" href="tel:+390550000000">+39 055 000 0000</a></dd></div>
-        <div><dt class="m-text-3">Email</dt><dd class="m-text"><a data-8b-placeholder="email" class="m-link" href="mailto:posti@binario-tre.example">posti@binario-tre.example</a></dd></div>
+        <div><dt class="m-text-3">Phone</dt><dd class="m-text"><a data-site-placeholder="phone" class="m-link" href="tel:+390550000000">+39 055 000 0000</a></dd></div>
+        <div><dt class="m-text-3">Email</dt><dd class="m-text"><a data-site-placeholder="email" class="m-link" href="mailto:posti@binario-tre.example">posti@binario-tre.example</a></dd></div>
       </dl>
-      <figure class="m-window ct__photo" data-8b-motion="window"><img src="https://images.unsplash.com/photo-1708110874093-eae1241d1b74?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMHRyYWluJTIwY29tcGFydG1lbnR8ZW58MXwwfHx8MTc5MTM2NTg3OHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=550&q=60" alt="The open door of an old train carriage looking down its empty aisle" width="1600" height="1065" loading="lazy"></figure>
+      <figure class="m-window ct__photo" data-site-motion="window"><img src="https://images.unsplash.com/photo-1708110874093-eae1241d1b74?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMHRyYWluJTIwY29tcGFydG1lbnR8ZW58MXwwfHx8MTc5MTM2NTg3OHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=550&q=60" alt="The open door of an old train carriage looking down its empty aisle" width="1600" height="1065" loading="lazy"></figure>
     </div>
-    <form data-8b-placeholder="form" class="m-surface ct__form" action="#" method="post">
+    <form data-site-placeholder="form" class="m-surface ct__form" action="#" method="post">
       <div class="m-surface__body">
         <h3 class="m-text-5">Enquiry</h3>
         <label class="m-field"><span class="m-text-3">Name</span><input name="name" type="text" autocomplete="name" required></label>
@@ -1046,25 +1039,25 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 </main>
-<!-- footer: a band of sleeper bars, the large wordmark, three columns and a legal line with the Design: 8B credit -->
-<footer id="footer" data-8b-section="footer">
-  <div class="m-bars ft__bars" aria-hidden="true" data-8b-motion="rails"><span class="m-bars__run"><span class="m-bars__track"></span></span></div>
+
+<footer id="footer" data-site-section="footer">
+  <div class="m-bars ft__bars" aria-hidden="true" data-site-motion="rails"><span class="m-bars__run"><span class="m-bars__track"></span></span></div>
   <p class="ft__mark" style="--len:11">Binario Tre</p>
   <div class="ft__cols">
-    <div><h2 class="m-text-3">Binario Tre Viaggi</h2><p class="m-text">Via Esempio 1, 50100 Firenze<br><a data-8b-placeholder="phone" class="m-link" href="tel:+390550000000">+39 055 000 0000</a> · <a data-8b-placeholder="email" class="m-link" href="mailto:posti@binario-tre.example">posti@binario-tre.example</a></p></div>
+    <div><h2 class="m-text-3">Binario Tre Viaggi</h2><p class="m-text">Via Esempio 1, 50100 Firenze<br><a data-site-placeholder="phone" class="m-link" href="tel:+390550000000">+39 055 000 0000</a> · <a data-site-placeholder="email" class="m-link" href="mailto:posti@binario-tre.example">posti@binario-tre.example</a></p></div>
     <div><h2 class="m-text-3">Travel</h2><p class="ft__links"><a class="m-link" href="#journeys">The lines</a><a class="m-link" href="#departures">Departures</a><a class="m-link" href="#private">Private carriages</a></p></div>
     <div><h2 class="m-text-3">Help</h2><p class="ft__links"><a class="m-link" href="#faq">Questions</a><a class="m-link" href="#contact">Contact</a><a class="m-link" href="#faq">Booking terms</a></p></div>
   </div>
-  <p class="ft__small">© 2026 Binario Tre Viaggi S.r.l. · Licensed tour operator, Regione Toscana · VAT IT 00000000000 · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+  <p class="ft__small">© 2026 Binario Tre Viaggi S.r.l. · Licensed tour operator, Regione Toscana · VAT IT 00000000000</p>
 </footer>
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1079,17 +1072,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1107,15 +1100,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1155,8 +1148,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1168,11 +1161,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1219,22 +1212,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1245,10 +1238,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1257,14 +1250,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
