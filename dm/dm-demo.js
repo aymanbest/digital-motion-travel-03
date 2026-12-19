@@ -219,6 +219,19 @@
       try { sessionStorage.removeItem("dm-demo-min"); } catch (e) {}
     });
     document.body.appendChild(host);
+
+    // Room under the page's last footer, in its own colours, so the floating bar
+    // never covers the footer's final line (the "© 2026 Digital Motion" notice).
+    var footers = document.getElementsByTagName("footer");
+    var last = footers[footers.length - 1];
+    var room = 84;
+    if (last) {
+      var pad = parseFloat(getComputedStyle(last).paddingBottom) || 0;
+      last.style.setProperty("padding-bottom", "calc(" + (pad + room) + "px + env(safe-area-inset-bottom,0px))", "important");
+      last.setAttribute("data-dm-room", "");
+    } else {
+      document.body.style.setProperty("padding-bottom", room + "px", "important");
+    }
   }
 
   if (document.body) mount();
